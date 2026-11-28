@@ -30,7 +30,7 @@ Olá! Me chamo **Lucas**, sou brasileiro 🇧🇷 e apaixonado por tecnologia, i
 ## 🔗 Connect with me!
 
 <!-- Adicione aqui seus links, por exemplo:
-<a href="https://github.com/paulopontodev"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/zyrkv"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://discord.com/users/SEU_ID"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
 -->
 
@@ -47,9 +47,9 @@ Olá! Me chamo **Lucas**, sou brasileiro 🇧🇷 e apaixonado por tecnologia, i
   &nbsp;
   <img alt="Git" title="Git" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
   &nbsp;
-  <img alt="GitHub" title="GitHub" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
+  <img alt="GitHub" title="GitHub" width="40px" src="https://cdn.simpleicons.org/github/white" />
   &nbsp;
-  <img alt="Vercel" title="Vercel" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" />
+  <img alt="Vercel" title="Vercel" width="40px" src="https://cdn.simpleicons.org/vercel/white" />
 </p>
 
 <br clear="right"/>
@@ -62,13 +62,13 @@ Olá! Me chamo **Lucas**, sou brasileiro 🇧🇷 e apaixonado por tecnologia, i
   <img
     alt="GitHub Stats"
     height="200"
-    src="https://github-readme-stats-two-omega-43.vercel.app/api?username=paulopontodev&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
+    src="https://github-readme-stats-two-omega-43.vercel.app/api?username=zyrkv&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
   />
   &nbsp;&nbsp;
   <img
     alt="Top Languages"
     height="200"
-    src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=paulopontodev&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff"
+    src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=zyrkv&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff"
   />
 </div>
 
@@ -76,8 +76,8 @@ Olá! Me chamo **Lucas**, sou brasileiro 🇧🇷 e apaixonado por tecnologia, i
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/paulopontodev/paulopontodev/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/paulopontodev/paulopontodev/output/github-contribution-grid-snake-dark.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/paulopontodev/paulopontodev/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zyrkv/zyrkv/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zyrkv/zyrkv/output/github-contribution-grid-snake-dark.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/zyrkv/zyrkv/output/github-contribution-grid-snake.svg">
   </picture>
 </div>

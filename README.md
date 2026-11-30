@@ -5,7 +5,7 @@
 
   <br/>
 
-  <img src="./src/rika.gif" alt="GIF :D" width="220" />
+  <img src="./src/rika.gif" alt="GIF :D" width="490" />
 </div>
 
 <br/>

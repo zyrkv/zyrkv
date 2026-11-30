@@ -5,7 +5,6 @@
 
   <br/>
 
-  <!-- GIF novo: salve o arquivo do GIF em src/rika.gif no seu repositório -->
   <img src="./src/rika.gif" alt="GIF :D" width="220" />
 </div>
 
@@ -62,13 +61,13 @@ Olá! Me chamo **Lucas**, sou brasileiro 🇧🇷 e apaixonado por tecnologia, i
   <img
     alt="GitHub Stats"
     height="200"
-    src="https://github-readme-stats-two-omega-43.vercel.app/api?username=paulopontodev&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
+    src="https://github-readme-stats-two-omega-43.vercel.app/api?username=zyrkv&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
   />
   &nbsp;&nbsp;
   <img
     alt="Top Languages"
     height="200"
-    src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=paulopontodev&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff"
+    src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=zyrkv&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff"
   />
 </div>
 

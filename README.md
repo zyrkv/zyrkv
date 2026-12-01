@@ -60,23 +60,17 @@ Olá! Me chamo **Lucas**, sou brasileiro 🇧🇷 e apaixonado por tecnologia, i
 <div align="center">
   <img
     alt="GitHub Stats"
+    align="top"
     height="200"
     src="https://github-readme-stats-two-omega-43.vercel.app/api?username=zyrkv&show_icons=true&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
   />
   &nbsp;&nbsp;
   <img
     alt="Top Languages"
+    align="top"
     height="200"
     src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=zyrkv&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff"
   />
-</div>
-
----
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zyrkv/zyrkv/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zyrkv/zyrkv/output/github-contribution-grid-snake-dark.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/zyrkv/zyrkv/output/github-contribution-grid-snake.svg">
-  </picture>
+  <br/><br/>
+  <img alt="snake eating zyrkv" src="https://raw.githubusercontent.com/zyrkv/zyrkv/main/src/snake-zyrkv.svg" width="654" />
 </div>

@@ -24,6 +24,7 @@
 <a href="#-connect-with-me">Contato</a> &nbsp;•&nbsp;
 <a href="#%EF%B8%8F-my-stack">Stack</a> &nbsp;•&nbsp;
 <a href="#-evolução">Evolução</a> &nbsp;•&nbsp;
+<a href="#-jogue-comigo">Jogo</a> &nbsp;•&nbsp;
 <a href="#-github-stats">Stats</a>
 
 </div>
@@ -121,6 +122,24 @@ Git/GitHub  ███████████░░░░░░░░░  55%
 ```
 
 <sub>🎯 Barras ilustrativas: ajuste os números do jeito que achar mais justo.</sub>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+## 🎮 Jogue comigo!
+
+> Desafie meu bot no jogo da velha. Você joga com ⭕, eu jogo com ❌. Clique em uma casa vazia, envie a issue que abrir e aguarde alguns segundos para o tabuleiro atualizar. Boa sorte! 😈
+
+<!-- TTT-START -->
+<div align="center">
+
+<table align="center"><tr><td align="center" width="80" height="80"><h1><a href="https://github.com/zyrkv/zyrkv/issues/new?title=ttt%7Cmove%7C0&body=Apenas+clique+em+Submit+new+issue.+O+tabuleiro+atualiza+em+alguns+segundos.">⬜</a></h1></td><td align="center" width="80" height="80"><h1><a href="https://github.com/zyrkv/zyrkv/issues/new?title=ttt%7Cmove%7C1&body=Apenas+clique+em+Submit+new+issue.+O+tabuleiro+atualiza+em+alguns+segundos.">⬜</a></h1></td><td align="center" width="80" height="80"><h1><a href="https://github.com/zyrkv/zyrkv/issues/new?title=ttt%7Cmove%7C2&body=Apenas+clique+em+Submit+new+issue.+O+tabuleiro+atualiza+em+alguns+segundos.">⬜</a></h1></td></tr><tr><td align="center" width="80" height="80"><h1><a href="https://github.com/zyrkv/zyrkv/issues/new?title=ttt%7Cmove%7C3&body=Apenas+clique+em+Submit+new+issue.+O+tabuleiro+atualiza+em+alguns+segundos.">⬜</a></h1></td><td align="center" width="80" height="80"><h1><a href="https://github.com/zyrkv/zyrkv/issues/new?title=ttt%7Cmove%7C4&body=Apenas+clique+em+Submit+new+issue.+O+tabuleiro+atualiza+em+alguns+segundos.">⬜</a></h1></td><td align="center" width="80" height="80"><h1><a href="https://github.com/zyrkv/zyrkv/issues/new?title=ttt%7Cmove%7C5&body=Apenas+clique+em+Submit+new+issue.+O+tabuleiro+atualiza+em+alguns+segundos.">⬜</a></h1></td></tr><tr><td align="center" width="80" height="80"><h1><a href="https://github.com/zyrkv/zyrkv/issues/new?title=ttt%7Cmove%7C6&body=Apenas+clique+em+Submit+new+issue.+O+tabuleiro+atualiza+em+alguns+segundos.">⬜</a></h1></td><td align="center" width="80" height="80"><h1><a href="https://github.com/zyrkv/zyrkv/issues/new?title=ttt%7Cmove%7C7&body=Apenas+clique+em+Submit+new+issue.+O+tabuleiro+atualiza+em+alguns+segundos.">⬜</a></h1></td><td align="center" width="80" height="80"><h1><a href="https://github.com/zyrkv/zyrkv/issues/new?title=ttt%7Cmove%7C8&body=Apenas+clique+em+Submit+new+issue.+O+tabuleiro+atualiza+em+alguns+segundos.">⬜</a></h1></td></tr></table>
+
+🎯 Sua vez! Você joga com ⭕. Clique em um ⬜ para jogar.
+
+🏆 Placar: **zyrkv 0** × Visitantes 0 · Empates 0
+
+</div>
+<!-- TTT-END -->
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 

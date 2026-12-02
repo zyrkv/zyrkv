@@ -143,10 +143,6 @@ Git/GitHub  ███████████░░░░░░░░░  55%
   <br/><br/>
   <img alt="Streak" src="https://streak-stats.demolab.com?user=zyrkv&theme=dark&background=000000&border=FFFFFF&ring=5865F2&fire=5865F2&currStreakLabel=FFFFFF&locale=pt_BR&hide_border=false" height="170"/>
   <br/><br/>
-  <img alt="Troféus" src="https://github-profile-trophy.vercel.app/?username=zyrkv&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" width="100%"/>
-  <br/><br/>
-  <img alt="Atividade" src="https://github-readme-activity-graph.vercel.app/graph?username=zyrkv&bg_color=000000&color=ffffff&line=5865F2&point=ffffff&area=true&area_color=5865F2&hide_border=true" width="100%"/>
-  <br/><br/>
   <img alt="snake eating zyrkv" src="https://raw.githubusercontent.com/zyrkv/zyrkv/main/src/snake-zyrkv.svg" width="654" />
 </div>
 

@@ -1,0 +1,43 @@
+name: Jogo da Velha
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: tictactoe
+  cancel-in-progress: false
+
+jobs:
+  play:
+    if: startsWith(github.event.issue.title, 'ttt|')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Jogar
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          MSG_FILE: /tmp/ttt_msg.txt
+        run: python3 tictactoe/play.py
+
+      - name: Salvar tabuleiro
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "🎮 jogo da velha"
+          git pull --rebase
+          git push
+
+      - name: Responder e fechar issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body-file /tmp/ttt_msg.txt
+          gh issue close "$ISSUE_NUMBER"

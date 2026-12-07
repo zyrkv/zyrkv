@@ -15,8 +15,8 @@
 <img src="https://img.shields.io/badge/Brasil-%F0%9F%87%A7%F0%9F%87%B7-009c3b?style=for-the-badge&labelColor=000000" alt="Brasil"/>
 <img src="https://img.shields.io/badge/Natal-2026%20%F0%9F%8E%84-c0392b?style=for-the-badge&labelColor=0b3d1e" alt="Natal 2026"/>
 <img src="https://img.shields.io/badge/Status-Sempre%20Aprendendo-1e8449?style=for-the-badge&labelColor=000000" alt="Status"/>
-<img src="https://img.shields.io/github/followers/zyrkv?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=c0392b" alt="Seguidores"/>
-<img src="https://img.shields.io/github/stars/zyrkv?style=for-the-badge&logo=github&logoColor=white&labelColor=000000&color=1e8449" alt="Stars"/>
+<img src="https://img.shields.io/github/followers/zyrkv?style=for-the-badge&label=Seguidores&labelColor=000000&color=c0392b" alt="Seguidores"/>
+<img src="https://img.shields.io/github/stars/zyrkv?style=for-the-badge&label=Stars&labelColor=000000&color=1e8449" alt="Stars"/>
 <img src="https://komarev.com/ghpvc/?username=zyrkv&style=for-the-badge&color=c0392b&label=VISITAS&labelColor=0b3d1e" alt="Visitas"/>
 
 <br/><br/>
@@ -65,12 +65,12 @@ const zyrkv = {
 Quer trocar uma ideia, tirar uma dúvida ou fazer um projeto junto? Me chama no Discord:
 
 <p>
-  <img src="https://img.shields.io/badge/Discord-zyrkv-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: zyrkv"/>
-  <a href="https://github.com/zyrkv"><img src="https://img.shields.io/badge/GitHub-zyrkv-c0392b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <img src="https://img.shields.io/badge/Discord-zyrkv-5865F2?style=for-the-badge" alt="Discord: zyrkv"/>
+  <a href="https://github.com/zyrkv"><img src="https://img.shields.io/badge/GitHub-zyrkv-c0392b?style=for-the-badge" alt="GitHub"/></a>
 </p>
 
 <!-- Quando quiser deixar o Discord clicável, troque SEU_ID pelo seu ID numérico:
-<a href="https://discord.com/users/SEU_ID"><img src="https://img.shields.io/badge/Discord-zyrkv-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
+<a href="https://discord.com/users/SEU_ID"><img src="https://img.shields.io/badge/Discord-zyrkv-5865F2?style=for-the-badge" alt="Discord"/></a>
 -->
 
 <br clear="right"/>
@@ -100,14 +100,14 @@ Quer trocar uma ideia, tirar uma dúvida ou fazer um projeto junto? Me chama no 
 ### 🎁 Ferramentas
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-0b3d1e?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-8b0000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/HTML5-0b3d1e?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-8b0000?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/Git-0b3d1e?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-8b0000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Vercel-0b3d1e?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-  <img src="https://img.shields.io/badge/Discord-8b0000?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+  <img src="https://img.shields.io/badge/Python-%F0%9F%8E%84-0b3d1e?style=for-the-badge&labelColor=000000" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-%F0%9F%8E%81-8b0000?style=for-the-badge&labelColor=000000" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-%E2%AD%90-0b3d1e?style=for-the-badge&labelColor=000000" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-%F0%9F%8E%85-8b0000?style=for-the-badge&labelColor=000000" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Git-%E2%9D%84%EF%B8%8F-0b3d1e?style=for-the-badge&labelColor=000000" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-%F0%9F%8E%84-8b0000?style=for-the-badge&labelColor=000000" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Vercel-%F0%9F%8E%81-0b3d1e?style=for-the-badge&labelColor=000000" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Discord-%E2%AD%90-8b0000?style=for-the-badge&labelColor=000000" alt="Discord"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e8449,50:ffffff,100:c0392b&height=6" width="100%"/>
@@ -158,7 +158,7 @@ Quer trocar uma ideia, tirar uma dúvida ou fazer um projeto junto? Me chama no 
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Discord-zyrkv-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: zyrkv"/>
+<img src="https://img.shields.io/badge/Discord-zyrkv-5865F2?style=for-the-badge" alt="Discord: zyrkv"/>
 
 <br/>
 
